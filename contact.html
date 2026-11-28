@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Contact and pre-orders | North Star Bakery</title>
+<link href="styles.css" rel="stylesheet"/></head>
+<body class="contact">
+<header>
+<p class="brand"><img alt="" height="52" src="media/bakery-logo_c.png" width="52"/>North Star Bakery</p>
+<nav aria-label="Main navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="about.html">About the bakery</a></li>
+<li><a aria-current="page" href="contact.html">Contact and pre-orders</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<h1>Contact and pre-orders</h1>
+<section>
+<h2>Location and hours</h2>
+<address>North Star Bakery, 123 Maple Street (sample location)</address>
+<p>Monday to Saturday, 7 am to 5 pm; Sunday closed (sample hours).</p>
+</section>
+<section>
+<h2>Send a request</h2>
+<p>Required fields are marked with the word required.</p>
+<p>This demonstration form does not send actual orders.</p>
+<form action="contact.html" method="get">
+<fieldset>
+<legend>Contact information</legend>
+<label for="name">Full name (required)</label>
+<input id="name" name="name" required="" type="text"/>
+<label for="email">Email (required)</label>
+<input id="email" name="email" required="" type="email"/>
+</fieldset>
+<fieldset>
+<legend>Request details</legend>
+<label for="request">Request type (required)</label>
+<select id="request" name="request" required="">
+<option value="">Choose a request type</option>
+<option value="preorder">Pre-order</option>
+<option value="question">General question</option>
+</select>
+<label for="pickup">Pickup date (for pre-orders)</label>
+<input id="pickup" name="pickup" type="date"/>
+<label for="details">Item details or question (required)</label>
+<textarea id="details" minlength="5" name="details" required="" rows="4"></textarea>
+<label for="allergy">Allergy notes (optional)</label>
+<textarea id="allergy" name="allergy" rows="3"></textarea>
+</fieldset>
+<button type="submit">Submit request (demo)</button>
+</form>
+</section>
+</main>
+<footer>
+<p>North Star Bakery | Handmade for our community</p>
+</footer>
+</body>
+</html>
