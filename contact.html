@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Contact and pre-orders | North Star Bakery</title>
-<link href="styles.css" rel="stylesheet"/></head>
+<link href="styles.css" rel="stylesheet"/><script defer="" src="script.js"></script></head>
 <body class="contact">
 <header>
 <p class="brand"><img alt="" height="52" src="media/bakery-logo_c.png" width="52"/>North Star Bakery</p>
@@ -29,31 +29,31 @@
 <h2>Send a request</h2>
 <p>Required fields are marked with the word required.</p>
 <p>This demonstration form does not send actual orders.</p>
-<form action="contact.html" method="get">
+<form action="contact.html" id="request-form" method="get">
 <fieldset>
 <legend>Contact information</legend>
 <label for="name">Full name (required)</label>
-<input id="name" name="name" required="" type="text"/>
+<input aria-describedby="name-error" id="name" name="name" required="" type="text"/><p aria-live="polite" class="field-error" id="name-error"></p>
 <label for="email">Email (required)</label>
-<input id="email" name="email" required="" type="email"/>
+<input aria-describedby="email-error" id="email" name="email" required="" type="email"/><p aria-live="polite" class="field-error" id="email-error"></p>
 </fieldset>
 <fieldset>
 <legend>Request details</legend>
 <label for="request">Request type (required)</label>
-<select id="request" name="request" required="">
+<select aria-describedby="request-error" id="request" name="request" required="">
 <option value="">Choose a request type</option>
 <option value="preorder">Pre-order</option>
 <option value="question">General question</option>
-</select>
+</select><p aria-live="polite" class="field-error" id="request-error"></p>
 <label for="pickup">Pickup date (for pre-orders)</label>
-<input id="pickup" name="pickup" type="date"/>
+<label for="product">Pre-order product</label><select aria-describedby="product-error" id="product"><option value="">Choose a product</option><option value="bread">Signature Loaf</option><option value="pastry">Pastries</option><option value="cake">Celebration cake</option></select><p aria-live="polite" class="field-error" id="product-error"></p><label for="quantity">Quantity (1–20)</label><input aria-describedby="quantity-error" id="quantity" max="20" min="1" type="number" value="1"/><p aria-live="polite" class="field-error" id="quantity-error"></p><input aria-describedby="pickup-error" id="pickup" name="pickup" type="date"/><p aria-live="polite" class="field-error" id="pickup-error"></p>
 <label for="details">Item details or question (required)</label>
-<textarea id="details" minlength="5" name="details" required="" rows="4"></textarea>
+<textarea aria-describedby="details-error" id="details" minlength="5" name="details" required="" rows="4"></textarea><p aria-live="polite" class="field-error" id="details-error"></p>
 <label for="allergy">Allergy notes (optional)</label>
 <textarea id="allergy" name="allergy" rows="3"></textarea>
 </fieldset>
 <button type="submit">Submit request (demo)</button>
-</form>
+<p id="status" role="status"></p></form>
 </section>
 </main>
 <footer>

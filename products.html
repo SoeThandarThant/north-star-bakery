@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Products | North Star Bakery</title>
-<link href="styles.css" rel="stylesheet"/></head>
+<link href="styles.css" rel="stylesheet"/><script defer="" src="script.js"></script></head>
 <body class="products">
 <header>
 <p class="brand"><img alt="" height="52" src="media/bakery-logo_c.png" width="52"/>North Star Bakery</p>
@@ -30,18 +30,16 @@
 <img alt="North Star Bakery Signature Loaf" src="media/bakery-signature-loaf_c.png"/>
 <figcaption>Signature Loaf: a handmade bread for sharing.</figcaption>
 </figure>
-</section><section>
+<button aria-pressed="false" data-favorite="bread" type="button">Save favorite</button></section><section>
 <h2>Pastries</h2>
 <p>Croissants and sweet pastries: $3 to $6 each.</p>
-</section><section>
+<button aria-pressed="false" data-favorite="pastry" type="button">Save favorite</button></section><section>
 <h2>Cakes</h2>
 <p>Celebration cakes for birthdays and gatherings: $25 to $60.</p>
-</section></div>
-
-
+<button aria-pressed="false" data-favorite="cake" type="button">Save favorite</button></section></div>
 <p>Ask about availability, ingredients and allergy concerns.</p>
 <a class="button" href="contact.html">Request a bakery pre-order</a>
-</main>
+<section id="favorites"><h2>Your favorites</h2><p id="count" role="status"></p><ul id="list"></ul></section></main>
 <footer>
 <p>North Star Bakery | Handmade for our community</p>
 </footer>
